@@ -1,6 +1,3 @@
-# Stellar Bloom
-# KDE Plasma color scheme converted from the matching Ghostty palette.
-
 [ColorEffects:Disabled]
 Color=82,105,121
 ColorAmount=0
@@ -135,7 +132,7 @@ ForegroundVisited=208,161,215
 
 [General]
 ColorScheme=StellarBloom
-Name=Stellar Bloom
+Name=Stellar Bloom Dark
 shadeSortColumn=true
 
 [KDE]

@@ -4,14 +4,14 @@
         "Authors": [
             {
                 "Email": "",
-                "Name": ""
+                "Name": "Erick McGhee"
             }
         ],
         "Description": "",
         "Id": "Stellar Bloom",
-        "License": "",
+        "License": "MIT",
         "Name": "Stellar Bloom",
-        "Website": ""
+        "Website": "https://github.com/mcgheee"
     },
     "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
     "X-Plasma-APIVersion": "2",
