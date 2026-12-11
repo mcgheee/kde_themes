@@ -1,0 +1,26 @@
+# Nous Alt Dark — unofficial port
+# https://github.com/NousResearch/hermes-agent/blob/a98e539faae882a47eddadb77be6ea3f3ffeb575/apps/shared/src/theme-presets.ts#L385-L411
+
+palette = 0=#09286F
+palette = 1=#FF9C95
+palette = 2=#A6E3B5
+palette = 3=#FFD18A
+palette = 4=#A1C5FF
+palette = 5=#E2B9FF
+palette = 6=#98E4ED
+palette = 7=#FFE6CB
+palette = 8=#9CAFE4
+palette = 9=#FFB7B1
+palette = 10=#C1F5CB
+palette = 11=#FFE4AE
+palette = 12=#C5DCFF
+palette = 13=#F0D4FF
+palette = 14=#BCF4F8
+palette = 15=#FFF5E9
+
+background = #0D2F86
+foreground = #FFE6CB
+cursor-color = #FFE6CB
+cursor-text = #0D2F86
+selection-background = #3158AD
+selection-foreground = #FFE6CB

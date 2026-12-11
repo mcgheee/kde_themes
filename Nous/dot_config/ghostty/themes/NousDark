@@ -1,0 +1,42 @@
+# NousDark
+
+#background = #0d2f86
+#background = #2e3235
+background = #1c2025
+#background = #14181d
+foreground = #e6edf3
+ 
+cursor-color = #0053fd
+cursor-text = #ffe6cb
+
+selection-background = #0053fd
+selection-foreground = #fcfcfc
+
+#NOUS_ALT_BLUE = '#0053FD'
+#NOUS_ALT_NAVY = '#1540B1'
+#NOUS_ALT_CREAM = '#FFE6CB'
+
+# Normal colors
+palette = 0=#484f58
+palette = 1=#ff7b72
+palette = 2=#3fb950
+palette = 3=#d29922
+palette = 4=#58a6ff
+palette = 5=#bc8cff
+palette = 6=#39c5cf
+palette = 7=#b1bac4
+
+# Bright colors
+palette = 8=#6e7681
+palette = 9=#ffa198
+palette = 10=#56d364
+palette = 11=#e3b341
+palette = 12=#79c0ff
+palette = 13=#d2a8ff
+palette = 14=#56d4dd
+palette = 15=#ffffff
+
+
+
+
+
